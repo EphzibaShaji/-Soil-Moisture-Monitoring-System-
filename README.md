@@ -38,17 +38,21 @@ This project automates the watering process by using a *Soil Moisture Sensor* co
 | 3.3V / Vin | Sensor VCC | Power supply |
 | GND | All components | Common ground |
 
-> 🧭 *Tip:* You can include a wiring diagram image here:
+
 > 
-> ![Circuit Diagram](images/circuit_diagram.jpg)
->
-> ## REPORT[soil moisture pro report (4).pdf](https://github.com/user-attachments/files/22997874/soil.moisture.pro.report.4.pdf)
-[soil moisture pro report (4).pdf](https://github.com/user-attachments/files/22997835/soil.moisture.pro.report.4.pdf)
+## Circuit Diagram
+<img width="526" height="258" alt="Screenshot 2025-10-20 123729" src="https://github.com/user-attachments/assets/06eeb2da-caf2-4518-b71b-5aa86c4a7903" />
 
->## working video<img width="40" height="40" alt="W2MDyeo0zkf" src="https://github.com/user-attachments/assets/ac4eef1b-8018-4773-af40-92d8deed1cc2" />
->##block diagram![block diagram](https://github.com/user-attachments/assets/462c6a5c-38b7-4d99-8b6b-d54baf557430)
+## Report
+[soil moisture pro report.pdf](https://github.com/user-attachments/files/23003462/soil.moisture.pro.report.pdf)
+
+## Block Diagram
+![WhatsApp Image 2025-10-20 at 12 26 23_6f72e956](https://github.com/user-attachments/assets/d9b3456b-66b7-4ce9-81d6-60b73079c47d)
+## Working Video
+
+https://github.com/user-attachments/assets/2db77837-50b0-41c7-b37e-96bb84927a13
 
 
 
 
-![circuit diagram soil](https://github.com/user-attachments/assets/aec6f4f8-ba56-4d84-a193-24061fb3583b)
+
